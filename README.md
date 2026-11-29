@@ -1,23 +1,40 @@
 <div align="center">
 
-<img src="img/header.svg" alt="Max-Codevs" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/header.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/header-light.svg" />
+  <img src="img/header.svg" alt="Max-Codevs" width="100%" />
+</picture>
 
 <a href="https://github.com/max-codevs369">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Membangun+web+dari+frontend+sampai+server;Aplikasi+Android+dengan+Kotlin;PostgreSQL%2C+Supabase%2C+dan+Firebase;Rapi%2C+cepat%2C+dan+aman+sejak+baris+pertama" alt="Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Dari+desain+sampai+deploy+ke+server+sendiri;Web+dengan+Laravel%2C+Next.js%2C+dan+React;Android+native+dengan+Kotlin;PostgreSQL%2C+Supabase%2C+dan+Firebase" alt="Typing" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/Fullstack-Web-0ea5e9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Mobile-Android-a78bfa?style=flat-square" />
-  <img src="https://img.shields.io/badge/Software-Development-f472b6?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=max-codevs369&label=Kunjungan&color=0ea5e9&style=flat-square" />
+  <img src="https://img.shields.io/badge/status-terbuka_kolaborasi-34d399?style=flat-square" />
+  <img src="https://img.shields.io/badge/fokus-web_%26_android-38bdf8?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=max-codevs369&label=kunjungan&color=f472b6&style=flat-square" />
 </p>
 
 </div>
 
-## Tentang kami
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/divider-light.svg" />
+  <img src="img/divider.svg" width="100%" alt="" />
+</picture>
 
-Kami **Max-Codevs**, tim developer yang senang membangun produk sampai benar-benar jalan dipakai orang, bukan berhenti di demo. Kami mengerjakan dari tampilan, server, database, sampai deploy ke VPS sendiri.
+## `$ whoami`
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/terminal.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/terminal-light.svg" />
+  <img src="img/terminal.svg" width="100%" alt="Terminal Max-Codevs" />
+</picture>
+</div>
+
+Kami **Max-Codevs**, tim developer yang mengerjakan produk dari awal sampai benar-benar dipakai orang: merancang tampilan, menulis server dan API, menata database, lalu merilisnya ke VPS sendiri lengkap dengan HTTPS, backup, dan monitoring.
 
 ```kotlin
 data class MaxCodevs(
@@ -29,7 +46,13 @@ data class MaxCodevs(
 )
 ```
 
-## Tech stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/divider-light.svg" />
+  <img src="img/divider.svg" width="100%" alt="" />
+</picture>
+
+## `$ ls ~/stack`
 
 <table align="center">
   <tr>
@@ -71,44 +94,56 @@ data class MaxCodevs(
 
 </div>
 
-## Project unggulan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/divider-light.svg" />
+  <img src="img/divider.svg" width="100%" alt="" />
+</picture>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/max-codevs369/mibersworkflow">Mibers Duo Anam</a></h3>
-      <p>Website kelas lengkap: pengumuman, obrolan realtime, galeri kenangan, jadwal dan piket, notifikasi push, serta panel pengurus.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-      </p>
-      <a href="https://mibersduoanam.my.id"><b>Lihat website →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Kas MI 1B</h3>
-      <p>Aplikasi kas kelas: tagihan otomatis, pembayaran QRIS, verifikasi bendahara, saldo titipan, pengingat WhatsApp, buku kas, dan laporan PDF/Excel.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Inertia-9553E9?style=flat-square&logo=inertia&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
-      <i>Repository privat</i>
-    </td>
-  </tr>
-</table>
-
-## Aktivitas di GitHub
+## `$ ./status --projects`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=max-codevs369&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=38bdf8&icon_color=a78bfa&rank_icon=github&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=38bdf8&langs_count=8" height="165" alt="Top languages" />
+<a href="https://mibersduoanam.my.id">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/card-mibers.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="img/card-mibers-light.svg" />
+    <img src="img/card-mibers.svg" width="49%" alt="Mibers Duo Anam" />
+  </picture>
+</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/card-kas.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/card-kas-light.svg" />
+  <img src="img/card-kas.svg" width="49%" alt="Kas MI 1B" />
+</picture>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/divider-light.svg" />
+  <img src="img/divider.svg" width="100%" alt="" />
+</picture>
+
+## `$ git log --stats`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=max-codevs369&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=38bdf8&icon_color=a78bfa&rank_icon=github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=max-codevs369&show_icons=true&hide_border=true&title_color=0284c7&icon_color=7c3aed&rank_icon=github" />
+    <img src="https://github-readme-stats.vercel.app/api?username=max-codevs369&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=38bdf8&langs_count=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&hide_border=true&title_color=0284c7&langs_count=8" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=max-codevs369&theme=tokyonight&hide_border=true&background=0b1020&ring=a78bfa&fire=f472b6&currStreakLabel=38bdf8" alt="Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=max-codevs369&theme=tokyonight&hide_border=true&background=0b1020&ring=a78bfa&fire=f472b6&currStreakLabel=38bdf8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=max-codevs369&hide_border=true&ring=7c3aed&fire=db2777&currStreakLabel=0284c7" />
+    <img src="https://streak-stats.demolab.com/?user=max-codevs369&theme=tokyonight&hide_border=true" alt="Streak" />
+  </picture>
 </div>
 
 <div align="center">
@@ -119,7 +154,13 @@ data class MaxCodevs(
   </picture>
 </div>
 
-## Cara kami bekerja
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/divider-light.svg" />
+  <img src="img/divider.svg" width="100%" alt="" />
+</picture>
+
+## `$ cat prinsip.md`
 
 | Prinsip | Dalam praktik |
 |---|---|
@@ -128,15 +169,15 @@ data class MaxCodevs(
 | **Aman** | Validasi di server, hak akses ketat, dependensi rutin diaudit. |
 | **Tuntas** | Diuji di HP dan laptop, lalu dirilis sampai benar-benar dipakai. |
 
-## Hubungi kami
-
 <div align="center">
 
 <a href="https://github.com/max-codevs369"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://mibersduoanam.my.id"><img src="https://img.shields.io/badge/Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-<br/><br/>
-
-<sub>Max-Codevs · coding, creating, collaborating</sub>
-
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/footer-light.svg" />
+  <img src="img/footer.svg" width="100%" alt="Terima kasih sudah mampir" />
+</picture>
