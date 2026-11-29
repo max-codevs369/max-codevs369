@@ -110,11 +110,13 @@ data class MaxCodevs(
     <img src="img/card-mibers.svg" width="49%" alt="Mibers Duo Anam" />
   </picture>
 </a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/card-kas.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="img/card-kas-light.svg" />
-  <img src="img/card-kas.svg" width="49%" alt="Kas MI 1B" />
-</picture>
+<a href="https://finance.mibersduoanam.my.id">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/card-kas.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="img/card-kas-light.svg" />
+    <img src="img/card-kas.svg" width="49%" alt="Kas MI 1B" />
+  </picture>
+</a>
 </div>
 
 <picture>
@@ -172,7 +174,7 @@ data class MaxCodevs(
 <div align="center">
 
 <a href="https://github.com/max-codevs369"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://mibersduoanam.my.id"><img src="https://img.shields.io/badge/Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://ganigustio.vercel.app"><img src="https://img.shields.io/badge/Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
