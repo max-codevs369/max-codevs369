@@ -7,7 +7,7 @@
 </picture>
 
 <a href="https://github.com/max-codevs369">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Dari+desain+sampai+deploy+ke+server+sendiri;Web+dengan+Laravel%2C+Next.js%2C+dan+React;Backend+dengan+Flask+dan+Go;PostgreSQL%2C+Supabase%2C+dan+Firebase" alt="Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Dari+desain+sampai+deploy+ke+server+sendiri;Web+dengan+Laravel%2C+Next.js%2C+dan+React;Backend+dengan+Flask+dan+Go;PostgreSQL%2C+Supabase%2C+dan+Firebase" alt="Typing" />
 </a>
 
 <p>
