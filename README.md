@@ -1,8 +1,20 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/header.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/header-light.svg" />
+  <img src="img/header.svg" width="100%" alt="Max-Codevs" />
+</picture>
+
 ## Halo, kami Max-Codevs
 
 Tim kecil yang membangun aplikasi web dari awal sampai benar-benar dipakai: merancang tampilan, menulis backend dan API, menyusun database, lalu men-deploy dan merawatnya di server sendiri.
 
 Sehari-hari kami bekerja dengan Laravel, Next.js, dan Flask, dengan PostgreSQL sebagai database utama.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/terminal.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="img/terminal-light.svg" />
+  <img src="img/terminal.svg" width="100%" alt="Terminal Max-Codevs" />
+</picture>
 
 ### Stack
 
@@ -45,6 +57,12 @@ Sehari-hari kami bekerja dengan Laravel, Next.js, dan Flask, dengan PostgreSQL s
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&langs_count=6&hide_title=true" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&hide_border=true&langs_count=6&hide_title=true" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&hide_border=true&langs_count=6&hide_title=true" height="150" alt="Bahasa yang sering dipakai" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/snake.svg" width="100%" alt="Animasi kontribusi" />
 </picture>
 
 ### Kontak
