@@ -121,7 +121,7 @@ data class MaxCodevs(
 
 ## Cara kami bekerja
 
-| | |
+| Prinsip | Dalam praktik |
 |---|---|
 | **Rapi** | Kode tanpa sampah, struktur jelas, mudah dirawat tim berikutnya. |
 | **Cepat** | Halaman ringan, gambar dioptimasi, server tidak boros. |
