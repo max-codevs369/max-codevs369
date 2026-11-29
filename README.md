@@ -97,9 +97,29 @@ const maxCodevs = {
 
 ## `$ ./status --projects`
 
-<div align="center">
-<a href="https://github.com/max-codevs369/MemoSpaceSystemV2">
-  <picture>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/card-memospace.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-memospace-light.svg" /><img src="img/card-memospace.svg" width="100%" alt="MemoSpace" /></picture>
+<br />
+<a href="https://memospace.up.railway.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Buka website" /></picture></a> <a href="https://github.com/max-codevs369/MemoSpaceSystemV2"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="48%" alt="Lihat repo" /></picture></a>
+</td>
+<td width="50%" align="center" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/card-mibers.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-mibers-light.svg" /><img src="img/card-mibers.svg" width="100%" alt="Mibers Duo Anam" /></picture>
+<br />
+<a href="https://mibersduoanam.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Buka website" /></picture></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/card-kas.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-kas-light.svg" /><img src="img/card-kas.svg" width="100%" alt="Kas MI 1B" /></picture>
+<br />
+<a href="https://finance.mibersduoanam.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Buka website" /></picture></a>
+</td>
+</tr>
+</table>
+
+<picture>
     <source media="(prefers-color-scheme: dark)" srcset="img/card-memospace.svg" />
     <source media="(prefers-color-scheme: light)" srcset="img/card-memospace-light.svg" />
     <img src="img/card-memospace.svg" width="49%" alt="MemoSpace" />
