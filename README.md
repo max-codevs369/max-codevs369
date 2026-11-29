@@ -121,6 +121,10 @@ const maxCodevs = {
 </a>
 </div>
 
+<p align="center">
+  <a href="https://github.com/max-codevs369/MemoSpaceSystemV2"><img src="https://img.shields.io/badge/kode_MemoSpace-buka_di_GitHub-34d399?style=flat-square&logo=github" /></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="img/divider-light.svg" />
