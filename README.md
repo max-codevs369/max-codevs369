@@ -112,10 +112,6 @@ data class MaxCodevs(
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=max-codevs369&bg_color=0b1020&color=94a3b8&line=38bdf8&point=a78bfa&area=true&area_color=38bdf8&hide_border=true" width="100%" alt="Activity graph" />
-</div>
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/snake.svg" />
