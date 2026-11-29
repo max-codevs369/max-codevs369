@@ -120,32 +120,6 @@ const maxCodevs = {
 </table>
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/card-memospace.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="img/card-memospace-light.svg" />
-    <img src="img/card-memospace.svg" width="49%" alt="MemoSpace" />
-  </picture>
-</a>
-<a href="https://mibersduoanam.my.id">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/card-mibers.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="img/card-mibers-light.svg" />
-    <img src="img/card-mibers.svg" width="49%" alt="Mibers Duo Anam" />
-  </picture>
-</a>
-<a href="https://finance.mibersduoanam.my.id">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/card-kas.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="img/card-kas-light.svg" />
-    <img src="img/card-kas.svg" width="49%" alt="Kas MI 1B" />
-  </picture>
-</a>
-</div>
-
-<p align="center">
-  <a href="https://memospace.up.railway.app"><img src="https://img.shields.io/badge/MemoSpace-buka_website-34d399?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-</p>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="img/divider-light.svg" />
   <img src="img/divider.svg" width="100%" alt="" />
