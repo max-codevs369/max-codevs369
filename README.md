@@ -98,7 +98,7 @@ const maxCodevs = {
 ## `$ ./status --projects`
 
 <div align="center">
-<a href="https://memospace.up.railway.app">
+<a href="https://github.com/max-codevs369/MemoSpaceSystemV2">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="img/card-memospace.svg" />
     <source media="(prefers-color-scheme: light)" srcset="img/card-memospace-light.svg" />
@@ -122,7 +122,7 @@ const maxCodevs = {
 </div>
 
 <p align="center">
-  <a href="https://github.com/max-codevs369/MemoSpaceSystemV2"><img src="https://img.shields.io/badge/kode_MemoSpace-buka_di_GitHub-34d399?style=flat-square&logo=github" /></a>
+  <a href="https://memospace.up.railway.app"><img src="https://img.shields.io/badge/MemoSpace-buka_website-34d399?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 <picture>
