@@ -7,12 +7,12 @@
 </picture>
 
 <a href="https://github.com/max-codevs369">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Dari+desain+sampai+deploy+ke+server+sendiri;Web+dengan+Laravel%2C+Next.js%2C+dan+React;Android+native+dengan+Kotlin;PostgreSQL%2C+Supabase%2C+dan+Firebase" alt="Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Dari+desain+sampai+deploy+ke+server+sendiri;Web+dengan+Laravel%2C+Next.js%2C+dan+React;Backend+dengan+Flask+dan+Go;PostgreSQL%2C+Supabase%2C+dan+Firebase" alt="Typing" />
 </a>
 
 <p>
   <img src="https://img.shields.io/badge/status-terbuka_kolaborasi-34d399?style=flat-square" />
-  <img src="https://img.shields.io/badge/fokus-web_%26_android-38bdf8?style=flat-square" />
+  <img src="https://img.shields.io/badge/fokus-fullstack_web-38bdf8?style=flat-square" />
   <img src="https://komarev.com/ghpvc/?username=max-codevs369&label=kunjungan&color=f472b6&style=flat-square" />
 </p>
 
@@ -36,14 +36,14 @@
 
 Kami **Max-Codevs**, tim developer yang mengerjakan produk dari awal sampai benar-benar dipakai orang: merancang tampilan, menulis server dan API, menata database, lalu merilisnya ke VPS sendiri lengkap dengan HTTPS, backup, dan monitoring.
 
-```kotlin
-data class MaxCodevs(
-    val fokus: List<String> = listOf("Fullstack Web", "Android", "Software"),
-    val andalan: List<String> = listOf("Laravel", "Next.js", "React", "Kotlin", "Go"),
-    val database: List<String> = listOf("PostgreSQL", "Supabase", "Firebase", "MySQL"),
-    val prinsip: String = "rapi, cepat, aman",
-    val terbukaKolaborasi: Boolean = true,
-)
+```ts
+const maxCodevs = {
+  fokus: ["Fullstack Web", "Backend", "Database"],
+  andalan: ["Laravel", "Next.js", "React", "Flask", "Go"],
+  database: ["PostgreSQL", "Supabase", "Firebase", "MySQL"],
+  prinsip: "rapi, cepat, aman",
+  terbukaKolaborasi: true,
+} as const;
 ```
 
 <picture>
@@ -57,7 +57,7 @@ data class MaxCodevs(
 <table align="center">
   <tr>
     <td align="center" width="170"><b>Bahasa</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kotlin,ts,js,php,go,java,dart,cs,c,html,css&perline=11" /></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,python,php,go,java,dart,cs,c,html,css&perline=12" /></td>
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
@@ -65,11 +65,7 @@ data class MaxCodevs(
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=laravel,nodejs,prisma,nginx&perline=11" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter&perline=11" /></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,flask,nodejs,prisma,nginx&perline=12" /></td>
   </tr>
   <tr>
     <td align="center"><b>Database & Cloud</b></td>
@@ -83,7 +79,6 @@ data class MaxCodevs(
 
 <div align="center">
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
@@ -103,6 +98,13 @@ data class MaxCodevs(
 ## `$ ./status --projects`
 
 <div align="center">
+<a href="https://memospace.up.railway.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/card-memospace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="img/card-memospace-light.svg" />
+    <img src="img/card-memospace.svg" width="49%" alt="MemoSpace" />
+  </picture>
+</a>
 <a href="https://mibersduoanam.my.id">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="img/card-mibers.svg" />
