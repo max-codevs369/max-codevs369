@@ -37,6 +37,10 @@ PROJECTS = [
          site='https://finance.mibersduoanam.my.id', repo=None,
          desc='Pencatatan kas kelas: tagihan berkala, pembayaran QRIS dan tunai, verifikasi bendahara, pengingat WhatsApp, dan laporan.',
          stack=['Laravel', 'React', 'PostgreSQL']),
+    dict(key='resumate', title='ResuMate', public=True, online=True,
+         site='https://resumate.alwaysdata.net', repo='https://github.com/max-codevs369/resumate',
+         desc='Pembuat CV ramah ATS: 10 template per profesi, editor dengan pratinjau langsung, PDF teks asli, dan cek peluang lolos dengan AI.',
+         stack=['Laravel', 'React', 'MySQL']),
 ]
 
 
