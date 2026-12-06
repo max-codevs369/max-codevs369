@@ -8,7 +8,7 @@
 
 Tim kecil yang membangun aplikasi web dari awal sampai benar-benar dipakai: merancang tampilan, menulis backend dan API, menyusun database, lalu men-deploy dan merawatnya di server sendiri.
 
-Sehari-hari kami bekerja dengan Laravel, Next.js, dan Flask, dengan PostgreSQL sebagai database utama.
+Sehari-hari kami bekerja dengan Laravel, Next.js, Flask, dan Go, dengan PostgreSQL sebagai database utama.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/terminal.svg" />
@@ -20,7 +20,7 @@ Sehari-hari kami bekerja dengan Laravel, Next.js, dan Flask, dengan PostgreSQL s
 
 <img src="https://skillicons.dev/icons?i=ts,js,python,php,go,react,nextjs,tailwind,laravel,flask,nodejs,prisma&perline=12" />
 <br />
-<img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,mysql,nginx,linux,git,vscode&perline=12" />
+<img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,mysql,nginx,linux,git,githubactions,netlify,vscode&perline=12" />
 
 ### Project
 
@@ -49,19 +49,26 @@ Sehari-hari kami bekerja dengan Laravel, Next.js, dan Flask, dengan PostgreSQL s
 <a href="https://resumate.alwaysdata.net"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/resumate"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="48%" alt="Repository" /></picture></a>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/card-fintrack.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-fintrack-light.svg" /><img src="img/card-fintrack.svg" width="50%" alt="FinTrack" /></picture>
+<br />
+<a href="https://fintrack-money.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="24%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/Fintrack"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="24%" alt="Repository" /></picture></a>
+</td>
+</tr>
 </table>
 
 ### Aktivitas
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=max-codevs369&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117&hide_title=true&rank_icon=percentile" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=max-codevs369&show_icons=true&hide_border=true&hide_title=true&rank_icon=percentile" />
-  <img src="https://github-readme-stats.vercel.app/api?username=max-codevs369&show_icons=true&hide_border=true&hide_title=true&rank_icon=percentile" height="150" alt="Statistik GitHub" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/stats-light.svg" />
+  <img src="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/stats.svg" width="49%" alt="Statistik GitHub" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&langs_count=6&hide_title=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&hide_border=true&langs_count=6&hide_title=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=max-codevs369&layout=compact&hide_border=true&langs_count=6&hide_title=true" height="150" alt="Bahasa yang sering dipakai" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/langs.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/langs-light.svg" />
+  <img src="https://raw.githubusercontent.com/max-codevs369/max-codevs369/output/langs.svg" width="49%" alt="Bahasa yang sering dipakai" />
 </picture>
 
 <picture>

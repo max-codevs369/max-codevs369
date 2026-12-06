@@ -22,13 +22,14 @@ THEMES = {
 }
 
 LANG = {'Flask': '#3572A5', 'MySQL': '#e38c00', 'Bootstrap': '#7952b3', 'Next.js': '#3178c6',
-        'Prisma': '#5a67d8', 'PostgreSQL': '#336791', 'Laravel': '#f05340', 'React': '#61dafb'}
+        'Prisma': '#5a67d8', 'PostgreSQL': '#336791', 'Laravel': '#f05340', 'React': '#61dafb',
+        'Go': '#00ADD8'}
 
 PROJECTS = [
     dict(key='memospace', title='MemoSpace', public=True, online=True,
-         site='https://memospace.up.railway.app', repo='https://github.com/max-codevs369/MemoSpaceSystemV2',
+         site='https://memospace.mibersduoanam.my.id', repo='https://github.com/max-codevs369/MemoSpaceSystemV2',
          desc='Aplikasi catatan pribadi tanpa akun. Mendukung pencarian, filter tanggal dan jam, autosave, serta ekspor ke TXT, MD, dan PDF.',
-         stack=['Flask', 'MySQL', 'Bootstrap']),
+         stack=['Flask', 'PostgreSQL', 'Bootstrap']),
     dict(key='mibers', title='Mibers Duo Anam', public=False, online=True,
          site='https://mibersduoanam.my.id', repo=None,
          desc='Website kelas untuk pengumuman, obrolan, galeri, jadwal piket, dan notifikasi push, lengkap dengan panel pengurus.',
@@ -41,6 +42,10 @@ PROJECTS = [
          site='https://resumate.alwaysdata.net', repo='https://github.com/max-codevs369/resumate',
          desc='Pembuat CV ramah ATS: 10 template per profesi, editor dengan pratinjau langsung, PDF teks asli, dan cek peluang lolos dengan AI.',
          stack=['Laravel', 'React', 'MySQL']),
+    dict(key='fintrack', title='FinTrack', public=True, online=True,
+         site='https://fintrack-money.netlify.app', repo='https://github.com/max-codevs369/Fintrack',
+         desc='Pengelola keuangan pribadi: banyak dompet, anggaran, tagihan rutin, target tabungan, grafik, dan notifikasi push di HP.',
+         stack=['Go', 'React', 'PostgreSQL']),
 ]
 
 
@@ -146,6 +151,9 @@ def table():
         buttons = ' '.join(f'<a href="{url}">{picture("btn-" + kind, "Website" if kind == "website" else "Repository", "48%")}</a>'
                            for kind, url in access(pr))
         cells.append(f'<td width="50%" valign="top">\n{picture("card-" + pr["key"], pr["title"], "100%")}\n<br />\n{buttons}\n</td>')
+    if len(cells) % 2:
+        cells[-1] = (cells[-1].replace('<td width="50%" valign="top">', '<td colspan="2" align="center" valign="top">', 1)
+                     .replace('width="100%"', 'width="50%"', 1).replace('width="48%"', 'width="24%"'))
     rows = ['<tr>\n' + '\n'.join(cells[i:i + 2]) + '\n</tr>' for i in range(0, len(cells), 2)]
     return '<table>\n' + '\n'.join(rows) + '\n</table>'
 
