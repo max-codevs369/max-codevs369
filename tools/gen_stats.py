@@ -24,7 +24,7 @@ query($login: String!) {
       restrictedContributionsCount
       totalPullRequestContributions
       totalIssueContributions
-      contributionCalendar { totalContributions }
+      contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } }
     }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
       nodes {
@@ -61,7 +61,7 @@ def fetch():
     return dict(
         contributions=c['contributionCalendar']['totalContributions'],
         commits=c['totalCommitContributions'] + c['restrictedContributionsCount'],
-        prs=c['totalPullRequestContributions'],
+        active=sum(1 for w in c['contributionCalendar']['weeks'] for day in w['contributionDays'] if day['contributionCount']),
         repos=u['publicRepos']['totalCount'],
         langs=langs,
     )
@@ -84,7 +84,7 @@ def stats_svg(t, d):
     tiles = [
         ('Kontribusi setahun', d['contributions']),
         ('Commit setahun', d['commits']),
-        ('Pull request', d['prs']),
+        ('Hari aktif setahun', d['active']),
         ('Repositori publik', d['repos']),
     ]
     out = []
