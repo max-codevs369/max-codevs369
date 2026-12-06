@@ -29,7 +29,7 @@ Sehari-hari kami bekerja dengan Laravel, Next.js, Flask, dan Go, dengan PostgreS
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/card-memospace.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-memospace-light.svg" /><img src="img/card-memospace.svg" width="100%" alt="MemoSpace" /></picture>
 <br />
-<a href="https://memospace.mibersduoanam.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Website" /></picture></a>
+<a href="https://memospace.mibersduoanam.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/MemoSpaceSystemV2"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="48%" alt="Repository" /></picture></a>
 </td>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/card-mibers.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-mibers-light.svg" /><img src="img/card-mibers.svg" width="100%" alt="Mibers Duo Anam" /></picture>
@@ -46,14 +46,14 @@ Sehari-hari kami bekerja dengan Laravel, Next.js, Flask, dan Go, dengan PostgreS
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/card-resumate.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-resumate-light.svg" /><img src="img/card-resumate.svg" width="100%" alt="ResuMate" /></picture>
 <br />
-<a href="https://resumate.alwaysdata.net"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Website" /></picture></a>
+<a href="https://resumate.alwaysdata.net"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/resumate"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="48%" alt="Repository" /></picture></a>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/card-fintrack.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-fintrack-light.svg" /><img src="img/card-fintrack.svg" width="50%" alt="FinTrack" /></picture>
 <br />
-<a href="https://fintrack-money.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="24%" alt="Website" /></picture></a>
+<a href="https://fintrack-money.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="24%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/Fintrack"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="24%" alt="Repository" /></picture></a>
 </td>
 </tr>
 </table>

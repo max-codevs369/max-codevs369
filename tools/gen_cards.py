@@ -26,7 +26,7 @@ LANG = {'Flask': '#3572A5', 'MySQL': '#e38c00', 'Bootstrap': '#7952b3', 'Next.js
         'Go': '#00ADD8'}
 
 PROJECTS = [
-    dict(key='memospace', title='MemoSpace', public=False, online=True,
+    dict(key='memospace', title='MemoSpace', public=True, online=True,
          site='https://memospace.mibersduoanam.my.id', repo='https://github.com/max-codevs369/MemoSpaceSystemV2',
          desc='Aplikasi catatan pribadi tanpa akun. Mendukung pencarian, filter tanggal dan jam, autosave, serta ekspor ke TXT, MD, dan PDF.',
          stack=['Flask', 'PostgreSQL', 'Bootstrap']),
@@ -38,11 +38,11 @@ PROJECTS = [
          site='https://finance.mibersduoanam.my.id', repo=None,
          desc='Pencatatan kas kelas: tagihan berkala, pembayaran QRIS dan tunai, verifikasi bendahara, pengingat WhatsApp, dan laporan.',
          stack=['Laravel', 'React', 'PostgreSQL']),
-    dict(key='resumate', title='ResuMate', public=False, online=True,
+    dict(key='resumate', title='ResuMate', public=True, online=True,
          site='https://resumate.alwaysdata.net', repo='https://github.com/max-codevs369/resumate',
          desc='Pembuat CV ramah ATS: 10 template per profesi, editor dengan pratinjau langsung, PDF teks asli, dan cek peluang lolos dengan AI.',
          stack=['Laravel', 'React', 'MySQL']),
-    dict(key='fintrack', title='FinTrack', public=False, online=True,
+    dict(key='fintrack', title='FinTrack', public=True, online=True,
          site='https://fintrack-money.netlify.app', repo='https://github.com/max-codevs369/Fintrack',
          desc='Pengelola keuangan pribadi: banyak dompet, anggaran, tagihan rutin, target tabungan, grafik, dan notifikasi push di HP.',
          stack=['Go', 'React', 'PostgreSQL']),
