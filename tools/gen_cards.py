@@ -23,7 +23,7 @@ THEMES = {
 
 LANG = {'Flask': '#3572A5', 'MySQL': '#e38c00', 'Bootstrap': '#7952b3', 'Next.js': '#3178c6',
         'Prisma': '#5a67d8', 'PostgreSQL': '#336791', 'Laravel': '#f05340', 'React': '#61dafb',
-        'Go': '#00ADD8'}
+        'Go': '#00ADD8', 'Livewire': '#fb70a9'}
 
 PROJECTS = [
     dict(key='memospace', title='MemoSpace', public=True, online=True,
@@ -46,6 +46,10 @@ PROJECTS = [
          site='https://fintrack-money.netlify.app', repo='https://github.com/max-codevs369/Fintrack',
          desc='Pengelola keuangan pribadi: banyak dompet, anggaran, tagihan rutin, target tabungan, grafik, dan notifikasi push di HP.',
          stack=['Go', 'React', 'PostgreSQL']),
+    dict(key='genzchat', title='GenZ Chat', public=True, online=True,
+         site='https://chat.mibersduoanam.my.id', repo='https://github.com/max-codevs369/genzchat',
+         desc='Aplikasi chat ala WhatsApp: pesan realtime, foto, pesan suara, status 24 jam, serta telepon video dan telepon grup.',
+         stack=['Laravel', 'Livewire', 'PostgreSQL']),
 ]
 
 

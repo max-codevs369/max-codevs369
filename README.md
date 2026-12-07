@@ -50,10 +50,15 @@ Sehari-hari kami bekerja dengan Laravel, Next.js, Flask, dan Go, dengan PostgreS
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/card-fintrack.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-fintrack-light.svg" /><img src="img/card-fintrack.svg" width="50%" alt="FinTrack" /></picture>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/card-fintrack.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-fintrack-light.svg" /><img src="img/card-fintrack.svg" width="100%" alt="FinTrack" /></picture>
 <br />
-<a href="https://fintrack-money.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="24%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/Fintrack"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="24%" alt="Repository" /></picture></a>
+<a href="https://fintrack-money.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/Fintrack"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="48%" alt="Repository" /></picture></a>
+</td>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/card-genzchat.svg" /><source media="(prefers-color-scheme: light)" srcset="img/card-genzchat-light.svg" /><img src="img/card-genzchat.svg" width="100%" alt="GenZ Chat" /></picture>
+<br />
+<a href="https://chat.mibersduoanam.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-website.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-website-light.svg" /><img src="img/btn-website.svg" width="48%" alt="Website" /></picture></a> <a href="https://github.com/max-codevs369/genzchat"><picture><source media="(prefers-color-scheme: dark)" srcset="img/btn-repo.svg" /><source media="(prefers-color-scheme: light)" srcset="img/btn-repo-light.svg" /><img src="img/btn-repo.svg" width="48%" alt="Repository" /></picture></a>
 </td>
 </tr>
 </table>
